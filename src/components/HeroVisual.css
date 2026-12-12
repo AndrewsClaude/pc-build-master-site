@@ -1,0 +1,211 @@
+.hero-visual {
+  position: relative;
+  width: 100%;
+  max-width: 500px;
+  margin-left: auto;
+  z-index: 1;
+}
+
+.hero-visual__card {
+  position: relative;
+  padding: 16px 18px;
+  border-radius: 28px;
+  border: 1px solid rgba(148, 184, 235, 0.18);
+  background: linear-gradient(165deg, rgba(15, 30, 51, 0.97) 0%, rgba(7, 15, 27, 0.99) 100%);
+  box-shadow:
+    0 60px 110px -50px rgba(0, 0, 0, 0.95),
+    0 0 0 1px rgba(255, 255, 255, 0.015) inset,
+    0 1px 0 rgba(255, 255, 255, 0.07) inset;
+}
+
+.hero-visual__card::before {
+  content: '';
+  position: absolute;
+  inset: -40px -10px auto;
+  height: 240px;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(47, 107, 255, 0.22), transparent);
+  filter: blur(10px);
+  pointer-events: none;
+  z-index: -1;
+}
+
+.hero-visual__top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 2px 2px 4px;
+}
+
+.hero-visual__label {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  color: #8ea4bd;
+}
+
+.hero-visual__label svg {
+  color: #5f8ec9;
+}
+
+.hero-visual__svg {
+  width: 100%;
+  height: auto;
+  margin: 2px 0 0;
+  overflow: visible;
+}
+
+.hv-fan__blades {
+  animation-name: hv-spin;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+@keyframes hv-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ── Floating info cards ─────────────────────────────────────── */
+.float-card {
+  position: absolute;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px 10px 10px;
+  border-radius: 14px;
+  border: 1px solid rgba(148, 184, 235, 0.24);
+  background: rgba(10, 21, 38, 0.9);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 24px 48px -24px rgba(0, 0, 0, 0.9);
+  animation: float-card 7s ease-in-out infinite;
+}
+
+.float-card--purpose {
+  top: 18%;
+  right: -24px;
+}
+
+.float-card--approach {
+  bottom: 12%;
+  left: -32px;
+  animation-delay: -3.5s;
+}
+
+.float-card__icon {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 9px;
+  color: #7fb6ff;
+  background: rgba(37, 99, 235, 0.2);
+  border: 1px solid rgba(96, 165, 250, 0.28);
+  flex-shrink: 0;
+}
+
+.float-card--approach .float-card__icon {
+  color: #6fe0ee;
+  background: rgba(20, 160, 190, 0.16);
+  border-color: rgba(53, 211, 236, 0.27);
+}
+
+.float-card__text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.25;
+}
+
+.float-card__text strong {
+  font-family: var(--font-head);
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: #eaf2ff;
+}
+
+.float-card__text span {
+  margin-top: 2px;
+  font-size: 0.66rem;
+  color: #8ba0b9;
+}
+
+@keyframes float-card {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+@media (max-width: 1200px) {
+  .float-card--purpose {
+    right: -10px;
+  }
+
+  .float-card--approach {
+    left: -14px;
+  }
+}
+
+@media (max-width: 900px) {
+  .hero-visual {
+    max-width: 520px;
+    margin-inline: auto;
+  }
+}
+
+@media (max-width: 560px) {
+  .hero-visual__card {
+    padding: 14px 12px 0;
+    border-radius: 22px;
+  }
+
+  .hero-visual__label {
+    font-size: 0.58rem;
+    letter-spacing: 0.08em;
+  }
+
+  .float-card {
+    padding: 8px 10px 8px 8px;
+  }
+
+  .float-card--purpose {
+    top: 10%;
+    right: -4px;
+  }
+
+  .float-card--approach {
+    bottom: 8%;
+    left: -4px;
+  }
+
+  .float-card__icon {
+    width: 30px;
+    height: 30px;
+  }
+
+  .float-card__text strong {
+    font-size: 0.7rem;
+  }
+
+  .float-card__text span {
+    font-size: 0.6rem;
+  }
+}
+
+@media (max-width: 380px) {
+  .float-card__text span {
+    display: none;
+  }
+}

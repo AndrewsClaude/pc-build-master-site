@@ -1,0 +1,22 @@
+node_modules/
+dist/
+dist-ssr/
+*.local
+.vite/
+.DS_Store
+Thumbs.db
+*.log
+.deploy-staging-*/
+.deploy-backup-*/
+
+# Собранная папка для выгрузки — создаётся командой npm run deploy:folder
+Portfolio_Site_Master_1/
+Netlify_Deploy_*/
+
+# Переменные окружения
+.env
+.env.*
+
+# Служебные и учебные файлы, не для публикации
+.freebuff/
+docs/*.docx

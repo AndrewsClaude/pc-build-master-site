@@ -1,0 +1,42 @@
+.to-top {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 90;
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(148, 184, 235, 0.26);
+  border-radius: 14px;
+  color: #fff;
+  background: #0b1a2e;
+  box-shadow: 0 16px 32px -16px rgba(7, 17, 32, 0.9);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition:
+    opacity 0.25s ease,
+    visibility 0.25s ease,
+    transform 0.25s ease,
+    background 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.to-top.is-visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.to-top:hover {
+  background: var(--brand);
+  border-color: var(--brand);
+  transform: translateY(-3px);
+}
+
+@media (max-width: 560px) {
+  .to-top {
+    display: none;
+  }
+}

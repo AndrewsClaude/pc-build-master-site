@@ -1,0 +1,45 @@
+:root {
+  /* Palette */
+  --bg: #f3f6fb;
+  --bg-soft: #eaf0f9;
+  --surface: #ffffff;
+  --ink: #0b1a2e;
+  --ink-strong: #071120;
+  --text: #33455c;
+  --muted: #5d7089;
+  --line: #dfe7f2;
+  --line-strong: #cbd8e9;
+
+  --brand: #2563eb;
+  --brand-strong: #1d4ed8;
+  --brand-light: #e9f0ff;
+  --cyan: #0e9fc4;
+  --cyan-bright: #35d3ec;
+  --cyan-soft: #e6f8fc;
+
+  --dark: #060d19;
+  --dark-2: #0a1626;
+  --dark-3: #102139;
+  --dark-line: rgba(148, 184, 235, 0.14);
+
+  --white: #ffffff;
+
+  /* Layout */
+  --container: 1180px;
+  --header-h: 76px;
+
+  /* Shape */
+  --radius-sm: 12px;
+  --radius: 18px;
+  --radius-lg: 26px;
+  --radius-xl: 34px;
+
+  /* Elevation */
+  --shadow-sm: 0 1px 2px rgba(11, 26, 46, 0.05);
+  --shadow: 0 16px 40px -24px rgba(11, 26, 46, 0.3);
+  --shadow-lg: 0 32px 70px -40px rgba(11, 26, 46, 0.45);
+
+  /* Type */
+  --font-head: 'Manrope Variable', 'Manrope', 'Segoe UI', system-ui, sans-serif;
+  --font-body: 'Inter Variable', 'Inter', 'Segoe UI', system-ui, sans-serif;
+}
